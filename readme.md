@@ -1,6 +1,7 @@
 # 🎮 [Nama Game Anda]
 
 Proyek game 2D berbasis Python yang dibuat menggunakan pustaka **Pygame** sebagai bagian dari program **IT HERO QUANTUM**.
+MIRO PROJECT : https://miro.com/app/board/uXjVENqSBmo=/?share_link_id=915635240243%20Wilmar   
 
 ---
 
